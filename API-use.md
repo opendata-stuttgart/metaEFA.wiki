@@ -1,5 +1,5 @@
 ?search=   
-ist eine Volltextsuche  
+ist eine Volltextsuche auf das Feld `full_name`
   
 Beispiel:  
 `http://localhost:8000/api/v1/station/?search=tannenberg`  
