@@ -1,15 +1,17 @@
-api/station/abfahrt  
+api/station/departure/date  
 
 
-Station id
-Name
-Full name
+--  
 
---
-Fahrzeuge (Zug, Bus, Taxi)
-Abfahrten
+Station id  
+Name  
+Full name  
 
-Parameter
-Station
-Zeit
-n (Anzahl)
+--  
+Fahrzeuge (Zug, Bus, Taxi)  
+Abfahrten  
+
+Parameter  
+Station  
+Zeit  
+n (Anzahl)  
