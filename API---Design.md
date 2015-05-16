@@ -1,4 +1,4 @@
-api/station/departure/date  
+api/station/stationid/departure/date  
 
 
 --  
