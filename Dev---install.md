@@ -1,5 +1,4 @@
 # Ubuntu 15.04
-# Docker installieren:
 ```
 # System updaten
 sudo apt-get update && sudo apt-get upgrade
