@@ -19,6 +19,8 @@ dc run web migrate
 #shell_plus oeffnen
 dc run web shell_plus
 #vvs Daten importieren
-dc run web makemigrations
-dc run web migrate
+from main.utils import populate_stations
+populate_stations()
+# shell mit strg d beenden
+
 ```
